@@ -17,7 +17,6 @@ void setup() {
   lcd.backlight();  // Turn on the LCD backlight
   //lcd.blink_on();
   //lcd.setCursor(0, 0);  // Set the cursor to the first column of the first row
-  //lcd.print("Electronics Simplified");  // Print a message
 }
 
 void loop() {
